@@ -40,5 +40,3 @@ The application follows a component-based, RESTful architecture and can be exten
 - 📦 Real-time order status updates
 
 ---
-
-## 🗂️ Project Structure
